@@ -1,0 +1,3 @@
+adult -> adult
+credit -> german
+criminal -> compass

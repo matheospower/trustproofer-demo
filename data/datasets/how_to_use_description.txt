@@ -1,0 +1,7 @@
+Download the AIF360 library.
+
+Navigate the library directory of your venv.
+
+Go to venv->lib->aif360->data->raw
+
+And copy paste the files of each dataset to the respective folders.

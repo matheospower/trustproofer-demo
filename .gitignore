@@ -1,0 +1,49 @@
+__pycache__/
+
+.env
+venv/
+.venv/
+.env-backup
+core/tai_process/agentops.log
+core/tai_process/temp.json
+core/tai_process/formated_metrics.txt
+**/agentops.log
+
+# Python cache/artifacts
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs and local runtime artifacts
+*.log
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Temp and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Public-release data policy: keep folder skeleton only
+data/datasets/**/*.csv
+data/datasets/**/*.data
+data/datasets/**/*.txt
+data/datasets/**/*.doc
+data/datasets/**/Index
+!data/datasets/how_to_use_description.txt
+!data/datasets/**/.gitkeep
